@@ -1,0 +1,7 @@
+# Runtime dependencies (SQLite backend is stdlib — no driver needed).
+rich>=13.0
+python-dotenv>=1.0
+
+# Optional: enable the MySQL backend with `pip install -r requirements.txt`
+# after uncommenting the line below, or `pip install .[mysql]`.
+# mysql-connector-python>=8.0
